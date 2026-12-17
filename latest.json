@@ -1,0 +1,7 @@
+{
+  "version": "0.17.0",
+  "package": "releases/juttoku-0.17.0.json",
+  "size": 448583,
+  "sig": "VgOomOCssoovs8mNZDCHaoWjTJS0HmHeyRoz1RbAVtDBASaPLxDa35qmARUSmTsGjp/n53zHRSXWOdhQPRdsDA==",
+  "notes": "Botón de actualizar con firma. Text-Break por letras, palabras o líneas."
+}
