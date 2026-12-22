@@ -1,7 +1,7 @@
 {
-  "version": "0.17.0",
-  "package": "releases/juttoku-0.17.0.json",
-  "size": 448583,
-  "sig": "VgOomOCssoovs8mNZDCHaoWjTJS0HmHeyRoz1RbAVtDBASaPLxDa35qmARUSmTsGjp/n53zHRSXWOdhQPRdsDA==",
-  "notes": "Botón de actualizar con firma. Text-Break por letras, palabras o líneas."
+  "version": "0.17.1",
+  "package": "releases/juttoku-0.17.1.json",
+  "size": 449036,
+  "sig": "lzIZmY4qufUPDHaQwcmNLr/vTzsNXaQhmA2i4mxXG+i0JdlllE+8NGiO0HtDOZ8PO05htQ8/ev8WMsSW8p55Bg==",
+  "notes": "Prueba del botón Actualizar: al terminar, Juttoku muestra «Juttoku actualizado a 0.17.1»."
 }
