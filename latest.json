@@ -1,7 +1,7 @@
 {
-  "version": "0.17.5",
-  "package": "releases/juttoku-0.17.5.json",
-  "size": 454047,
-  "sig": "t3IZ4RES5hES+NaCLHERc8eOzhKb1devU6gEm6aUF/dVit9b4qSKVgy5JBSR6oojtrPj2EPEcqPkwxLY9B+8AQ==",
-  "notes": "Align, Distribute y Grid ya no mueven dos veces a una capa hija; Null respeta los parent."
+  "version": "0.18.0",
+  "package": "releases/juttoku-0.18.0.json",
+  "size": 466696,
+  "sig": "vV30Xt9YXmpCHlbP9xwkMe9iief7tcdSw2KeRXoj01Mcydo2Erwz3dOwCFdvhtPYUZDXOOR34GZXZ9calmm5Cw==",
+  "notes": "Nuevo: Máscara → Shape y Shape → Máscara. Break lee mejor estrellas y rectángulos redondeados."
 }
