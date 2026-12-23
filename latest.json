@@ -1,7 +1,7 @@
 {
-  "version": "0.17.1",
-  "package": "releases/juttoku-0.17.1.json",
-  "size": 449036,
-  "sig": "lzIZmY4qufUPDHaQwcmNLr/vTzsNXaQhmA2i4mxXG+i0JdlllE+8NGiO0HtDOZ8PO05htQ8/ev8WMsSW8p55Bg==",
-  "notes": "Prueba del botón Actualizar: al terminar, Juttoku muestra «Juttoku actualizado a 0.17.1»."
+  "version": "0.17.2",
+  "package": "releases/juttoku-0.17.2.json",
+  "size": 451777,
+  "sig": "FdyqgNwCnJm0LbShAwtUw3XR1EczytPWvmH2olVb9a3Wf2pVbw19e80dVpGok3TvezaFuq9Q3rj7BSuAK7xMAQ==",
+  "notes": "Merge une texto con shapes. Los Mini abren más rápido. Arreglada la traducción de Refresh."
 }
