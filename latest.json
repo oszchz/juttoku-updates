@@ -1,7 +1,7 @@
 {
-  "version": "0.17.4",
-  "package": "releases/juttoku-0.17.4.json",
-  "size": 452725,
-  "sig": "VuK6Y/da05jtuJKa6hgt6rS4CXzc8jmgCANHsBm4tOZdUIEZ3JINSoL8x/yxUza2wsKe4v/ZxaIDLbIlyx9fAQ==",
-  "notes": "Merge deja el anchor en el centro de lo que unió."
+  "version": "0.17.5",
+  "package": "releases/juttoku-0.17.5.json",
+  "size": 454047,
+  "sig": "t3IZ4RES5hES+NaCLHERc8eOzhKb1devU6gEm6aUF/dVit9b4qSKVgy5JBSR6oojtrPj2EPEcqPkwxLY9B+8AQ==",
+  "notes": "Align, Distribute y Grid ya no mueven dos veces a una capa hija; Null respeta los parent."
 }
