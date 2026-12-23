@@ -1,7 +1,7 @@
 {
-  "version": "0.17.3",
-  "package": "releases/juttoku-0.17.3.json",
-  "size": 452396,
-  "sig": "L/FxkEMDqHAzVbMJkgU37dBFp2LNjnblkbskkQRg7fHjxX6iMmLrPPHCEeM8NU5X9VIPDG1YBC9KWOMnyAz/Dw==",
-  "notes": "Arreglo: el aviso de actualización ya no se pierde si una búsqueda falla. Merge une texto con shapes."
+  "version": "0.17.4",
+  "package": "releases/juttoku-0.17.4.json",
+  "size": 452725,
+  "sig": "VuK6Y/da05jtuJKa6hgt6rS4CXzc8jmgCANHsBm4tOZdUIEZ3JINSoL8x/yxUza2wsKe4v/ZxaIDLbIlyx9fAQ==",
+  "notes": "Merge deja el anchor en el centro de lo que unió."
 }
