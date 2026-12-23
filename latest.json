@@ -1,7 +1,7 @@
 {
-  "version": "0.17.2",
-  "package": "releases/juttoku-0.17.2.json",
-  "size": 451777,
-  "sig": "FdyqgNwCnJm0LbShAwtUw3XR1EczytPWvmH2olVb9a3Wf2pVbw19e80dVpGok3TvezaFuq9Q3rj7BSuAK7xMAQ==",
-  "notes": "Merge une texto con shapes. Los Mini abren más rápido. Arreglada la traducción de Refresh."
+  "version": "0.17.3",
+  "package": "releases/juttoku-0.17.3.json",
+  "size": 452396,
+  "sig": "L/FxkEMDqHAzVbMJkgU37dBFp2LNjnblkbskkQRg7fHjxX6iMmLrPPHCEeM8NU5X9VIPDG1YBC9KWOMnyAz/Dw==",
+  "notes": "Arreglo: el aviso de actualización ya no se pierde si una búsqueda falla. Merge une texto con shapes."
 }
